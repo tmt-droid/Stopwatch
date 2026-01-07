@@ -1,0 +1,53 @@
+body {
+  justify-items: center;
+  align-items: center;
+}
+.myH1 {
+  font-size: 3rem;
+  font-family: arial, sans-serif;
+  color: rgb(101, 99, 99);
+}
+.container {
+  background-color: rgb(255, 255, 255);
+  border-radius: 20px;
+  padding: 30px;
+  border: 3px solid;
+  display: flex;
+  flex-direction: column;
+}
+.display {
+  font-size: 40px;
+  font-weight: bold;
+  font-family: monospace;
+  color: hsl(0, 0%, 40%);
+  margin-bottom: 25px;
+  text-shadow: 1px 1px 1px hsla(0, 0%, 0%, 0.75);
+}
+button {
+  width: 70px;
+  border-radius: 6px;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+.startBtn {
+  background-color: hsl(115, 100%, 40%);
+}
+.startBtn:hover {
+  background-color: hsl(115, 100%, 50%);
+}
+.stopBtn {
+  background-color: hsl(10, 90%, 50%);
+}
+.stopBtn:hover {
+  background-color: hsl(10, 90%, 60%);
+}
+.resetBtn {
+  background-color: hsl(205, 90%, 40%);
+}
+.resetBtn:hover {
+  background-color: hsl(205, 90%, 50%);
+}
